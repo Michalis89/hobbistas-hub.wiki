@@ -23,9 +23,8 @@
 ## 🔥 Μελλοντικά Features
 (Μόλις προστεθούν οι λογαριασμοί χρηστών, θα ενημερωθεί αυτή η ενότητα.)
 
-🚀 **Δημιουργία Λογαριασμού** – Οι χρήστες θα μπορούν να κάνουν register και να αποθηκεύουν guides.  
-🚀 **Achievements Tracker** – Προσωπικό dashboard με τα platinum trophies σας.  
-🚀 **Community Contributions** – Δυνατότητα υποβολής guides από χρήστες.  
+🚀 **Δημιουργία Λογαριασμού** – Οι χρήστες θα μπορούν να κάνουν register και να αποθηκεύουν guides.
+🚀 **Community Contributions** – Δυνατότητα υποβολής guides, reviews και news από χρήστες.  
 
 ---
 
