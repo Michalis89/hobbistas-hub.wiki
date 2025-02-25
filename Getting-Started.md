@@ -16,4 +16,4 @@
 - **Επικοινωνήσετε μαζί μας μέσω Discord ή Twitter (όταν προστεθούν)**
 
 ---
-📝 **Θέλετε να συνεισφέρετε;** Δείτε τη σελίδα [Contributing](https://github.com/your-repo/wiki/Contributing) για πληροφορίες.
+📝 **Θέλετε να συνεισφέρετε;** Δείτε τη σελίδα [Contributing](https://github.com/Michalis89/Platinum-Hunters-GR/wiki/Contributing) για πληροφορίες.
