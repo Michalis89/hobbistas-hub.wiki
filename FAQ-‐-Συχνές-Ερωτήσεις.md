@@ -25,14 +25,14 @@
 Γίνεται **τακτικός έλεγχος** για την ακρίβεια των πληροφοριών. Οι χρήστες μπορούν επίσης να προτείνουν **βελτιώσεις ή updates**.
 
 ### 🔹 Μπορώ να υποβάλω το δικό μου guide;  
-Ναι! Δείτε τη σελίδα [Contributing](https://github.com/your-repo/wiki/Contributing) για οδηγίες.
+Ναι! Δείτε τη σελίδα [Contributing](https://github.com/Michalis89/Platinum-Hunters-GR/wiki/Contributing) για οδηγίες.
 
 ---
 
 ## 💻 Τεχνικά & Feedback  
 
 ### 🔹 Πώς μπορώ να αναφέρω ένα bug ή να προτείνω βελτίωση;  
-Ανοίξτε ένα **Issue** στο [GitHub](https://github.com/your-repo/issues) και περιγράψτε το πρόβλημα ή την ιδέα σας.
+Ανοίξτε ένα **Issue** στο [GitHub](https://github.com/Michalis89/Platinum-Hunters-GR/issues) και περιγράψτε το πρόβλημα ή την ιδέα σας.
 
 ### 🔹 Το site δεν φορτώνει σωστά. Τι να κάνω;  
 1. Δοκιμάστε να κάνετε **refresh** στη σελίδα.  
