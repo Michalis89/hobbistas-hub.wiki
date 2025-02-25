@@ -1,5 +1,3 @@
-# Contributing to Platinum Hunters GR
-
 Σας ευχαριστούμε που ενδιαφέρεστε να συνεισφέρετε στο **Platinum Hunters GR**! 🚀  
 Αν σας αρέσουν τα **video games, τα platinum trophies και η δημιουργία περιεχομένου**, μπορείτε να γίνετε **μέλος της ομάδας των αρθρογράφων μας**.
 
